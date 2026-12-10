@@ -1,0 +1,47 @@
+{
+  "model": "facebook/dinov2-small",
+  "device": "cpu",
+  "backbone_frozen": true,
+  "hidden_size": 384,
+  "cls_dimension": 384,
+  "patch_2x2_dimension": 1536,
+  "batch_size": 8,
+  "splits": [
+    {
+      "split": "train",
+      "samples": 902,
+      "cls_shape": [
+        902,
+        384
+      ],
+      "patch_2x2_shape": [
+        902,
+        1536
+      ]
+    },
+    {
+      "split": "validation",
+      "samples": 193,
+      "cls_shape": [
+        193,
+        384
+      ],
+      "patch_2x2_shape": [
+        193,
+        1536
+      ]
+    },
+    {
+      "split": "test",
+      "samples": 194,
+      "cls_shape": [
+        194,
+        384
+      ],
+      "patch_2x2_shape": [
+        194,
+        1536
+      ]
+    }
+  ]
+}

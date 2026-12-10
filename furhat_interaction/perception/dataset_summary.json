@@ -1,0 +1,28 @@
+{
+  "dataset": "DiffusionFER",
+  "total_csv_samples": 1292,
+  "matched_samples": 1289,
+  "missing_samples": 3,
+  "num_classes": 7,
+  "class_mapping": {
+    "0": "neutral",
+    "1": "happy",
+    "2": "sad",
+    "3": "surprise",
+    "4": "fear",
+    "5": "disgust",
+    "6": "angry"
+  },
+  "class_counts_csv": {
+    "0": 413,
+    "1": 338,
+    "2": 89,
+    "3": 166,
+    "4": 73,
+    "5": 53,
+    "6": 160
+  },
+  "annotation_folder_agreements": 1098,
+  "annotation_folder_disagreements": 194,
+  "extracted_png_files": 1289
+}

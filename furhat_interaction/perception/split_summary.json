@@ -1,0 +1,41 @@
+{
+  "random_seed": 42,
+  "train_ratio": 0.7,
+  "validation_ratio": 0.15,
+  "test_ratio": 0.15,
+  "total_samples": 1289,
+  "split_sizes": {
+    "train": 902,
+    "validation": 193,
+    "test": 194
+  },
+  "class_distribution": {
+    "train": {
+      "angry": 112,
+      "disgust": 37,
+      "fear": 51,
+      "happy": 236,
+      "neutral": 288,
+      "sad": 62,
+      "surprise": 116
+    },
+    "validation": {
+      "angry": 24,
+      "disgust": 8,
+      "fear": 11,
+      "happy": 50,
+      "neutral": 61,
+      "sad": 14,
+      "surprise": 25
+    },
+    "test": {
+      "angry": 24,
+      "disgust": 8,
+      "fear": 11,
+      "happy": 51,
+      "neutral": 62,
+      "sad": 13,
+      "surprise": 25
+    }
+  }
+}
