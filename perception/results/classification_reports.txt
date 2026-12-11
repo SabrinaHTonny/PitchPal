@@ -1,0 +1,55 @@
+=== DiffusionFER | CLS | LogReg_C0.1 ===
+              precision    recall  f1-score   support
+
+       happy      1.000     0.922     0.959        51
+     neutral      0.920     0.885     0.902        52
+        fear      0.538     0.636     0.583        11
+         sad      0.647     0.917     0.759        12
+       angry      0.923     0.889     0.906        27
+
+    accuracy                          0.882       153
+   macro avg      0.806     0.850     0.822       153
+weighted avg      0.898     0.882     0.888       153
+
+
+=== DiffusionFER | Patch2x2 | LogReg_C10.0 ===
+              precision    recall  f1-score   support
+
+       happy      0.959     0.922     0.940        51
+     neutral      0.808     0.808     0.808        52
+        fear      0.545     0.545     0.545        11
+         sad      0.571     0.667     0.615        12
+       angry      0.926     0.926     0.926        27
+
+    accuracy                          0.837       153
+   macro avg      0.762     0.773     0.767       153
+weighted avg      0.842     0.837     0.839       153
+
+
+=== FER2013 | CLS | RBF_SVM_C3.0 ===
+              precision    recall  f1-score   support
+
+       happy      0.747     0.747     0.747       150
+     neutral      0.556     0.627     0.589       150
+        fear      0.496     0.460     0.478       150
+         sad      0.430     0.427     0.428       150
+       angry      0.510     0.487     0.498       150
+
+    accuracy                          0.549       750
+   macro avg      0.548     0.549     0.548       750
+weighted avg      0.548     0.549     0.548       750
+
+
+=== FER2013 | Patch2x2 | RBF_SVM_C3.0 ===
+              precision    recall  f1-score   support
+
+       happy      0.763     0.793     0.778       150
+     neutral      0.584     0.673     0.625       150
+        fear      0.568     0.500     0.532       150
+         sad      0.444     0.420     0.432       150
+       angry      0.571     0.560     0.566       150
+
+    accuracy                          0.589       750
+   macro avg      0.586     0.589     0.586       750
+weighted avg      0.586     0.589     0.586       750
+

@@ -1,0 +1,5 @@
+Dataset,Head,Dims,Best_Classifier,Val_Macro_F1,Test_Macro_F1,Test_Acc
+DiffusionFER,CLS,384,LogReg_C0.1,0.7539,0.8218,0.8824
+DiffusionFER,Patch2x2,1536,LogReg_C10.0,0.7407,0.7669,0.8366
+FER2013,CLS,384,RBF_SVM_C3.0,0.5575,0.548,0.5493
+FER2013,Patch2x2,1536,RBF_SVM_C3.0,0.5632,0.5864,0.5893

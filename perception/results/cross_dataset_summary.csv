@@ -1,0 +1,9 @@
+Train_On,Test_On,Head,Test_Macro_F1
+DiffusionFER,FER2013,CLS,0.3162
+FER2013,DiffusionFER,CLS,0.4048
+Combined (RBF_SVM_C1.0),DiffusionFER,CLS,0.762
+Combined (RBF_SVM_C1.0),FER2013,CLS,0.5494
+DiffusionFER,FER2013,Patch2x2,0.3704
+FER2013,DiffusionFER,Patch2x2,0.4324
+Combined (RBF_SVM_C1.0),DiffusionFER,Patch2x2,0.6726
+Combined (RBF_SVM_C1.0),FER2013,Patch2x2,0.5708

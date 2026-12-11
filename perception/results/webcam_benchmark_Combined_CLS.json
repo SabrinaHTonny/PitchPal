@@ -1,0 +1,25 @@
+{
+  "model": "Combined_CLS",
+  "feature_type": "CLS",
+  "face_detector": "OpenCV FaceDetectorYN (YuNet 2023mar)",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "cpu_cores": 8,
+    "python": "3.12.10",
+    "torch": "2.15.0+cpu",
+    "opencv": "5.1.0",
+    "camera_resolution": "640x480",
+    "camera_reported_fps": 30.0
+  },
+  "frames_evaluated": 138,
+  "duration_sec": 37.4,
+  "effective_fps": 3.69,
+  "median_latency_ms": 97.5,
+  "p95_latency_ms": 197.9,
+  "valid_output_coverage_pct": 60.9,
+  "raw_label_switches": 26,
+  "filtered_label_switches": 2,
+  "switch_reduction_pct": 92.3,
+  "response_delays_after_mark_ms": []
+}

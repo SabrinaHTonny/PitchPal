@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-12-11T15:31:25.206349+00:00",
+  "model": "Combined_CLS",
+  "feature_type": "CLS",
+  "valid": true,
+  "stale": false,
+  "status": "ok",
+  "label_filtered": "sad",
+  "confidence_filtered": 0.3761,
+  "label_raw": "sad",
+  "confidence_raw": 0.3836,
+  "latency_ms": 123.8,
+  "prediction_age_ms": 0.04
+}
